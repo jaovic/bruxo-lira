@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Cinzel, Cormorant_Garamond } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -56,6 +57,7 @@ export default function RootLayout({
 				<main id="conteudo">{children}</main>
 				<SiteFooter />
 				<WhatsappFloating />
+				<Analytics />
 			</body>
 		</html>
 	);
