@@ -116,7 +116,7 @@ export default async function ProdutoPage({ params }: Props) {
 									`Olá, Bruxo Lira. Tenho interesse em: ${produto.titulo} (${produto.valor}).`,
 								)}
 								externo
-								className="mt-8 w-full sm:w-auto"
+								className="mt-8 w-full max-[359px]:px-5 sm:w-auto"
 							>
 								<FaWhatsapp size={18} />
 								Iniciar atendimento
