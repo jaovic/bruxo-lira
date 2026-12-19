@@ -101,7 +101,7 @@ export default async function ProdutoPage({ params }: Props) {
 
 						<div>
 							<p className="rotulo">{cat.nome}</p>
-							<h1 className="texto-ouro mt-4 text-4xl font-semibold max-[359px]:text-3xl sm:text-5xl">
+							<h1 className="texto-ouro mt-4 text-4xl font-semibold max-[374px]:text-3xl sm:text-5xl">
 								{produto.titulo}
 							</h1>
 							<Ornamento className="my-7 justify-start" />
