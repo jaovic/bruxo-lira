@@ -37,7 +37,7 @@ export default function CarrosselPrints({ prints }: { prints: string[] }) {
 			aria-label="Prints de conversas com clientes"
 			className="mx-auto max-w-4xl"
 		>
-			<div className="relative flex items-center justify-center gap-4 sm:gap-6">
+			<div className="relative flex items-center justify-center gap-4 max-[359px]:gap-2 sm:gap-6">
 				<BotaoSeta direcao="anterior" onClick={() => ir(-1)} />
 
 				<div className="flex items-center justify-center gap-5">
@@ -47,7 +47,7 @@ export default function CarrosselPrints({ prints }: { prints: string[] }) {
 							className={cn(
 								"moldura relative aspect-[9/16] shrink-0 overflow-hidden bg-carvao transition-all duration-500",
 								pos === 1
-									? "w-[230px] sm:w-[280px] md:w-[300px]"
+									? "w-[230px] max-[359px]:w-[calc(100vw-9rem)] sm:w-[280px] md:w-[300px]"
 									: "hidden w-[200px] opacity-35 blur-[1px] md:block",
 							)}
 							aria-hidden={pos !== 1}

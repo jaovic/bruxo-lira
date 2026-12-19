@@ -27,7 +27,7 @@ export default function ApostilaPage() {
 				descricao="O poder das ervas e dos elementos, por Gabriel do 7 da Lira."
 			/>
 
-			<section className="px-5 py-20 sm:py-28">
+			<section className="overflow-x-clip px-5 py-20 sm:py-28">
 				<Apostila comTitulo={false} />
 			</section>
 

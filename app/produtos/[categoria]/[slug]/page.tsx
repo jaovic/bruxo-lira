@@ -52,7 +52,7 @@ export default async function ProdutoPage({ params }: Props) {
 
 	return (
 		<>
-			<section className="brilho-vela px-5 pt-32 pb-20 sm:pt-40">
+			<section className="brilho-vela overflow-x-clip px-5 pt-32 pb-20 sm:pt-40">
 				<div className="mx-auto max-w-6xl">
 					<nav aria-label="Trilha" className="mb-10">
 						<ol className="flex flex-wrap items-center gap-2 font-display text-[0.68rem] tracking-[0.2em] text-cinza uppercase">
@@ -101,7 +101,7 @@ export default async function ProdutoPage({ params }: Props) {
 
 						<div>
 							<p className="rotulo">{cat.nome}</p>
-							<h1 className="texto-ouro mt-4 text-4xl font-semibold sm:text-5xl">
+							<h1 className="texto-ouro mt-4 text-4xl font-semibold max-[374px]:text-3xl sm:text-5xl">
 								{produto.titulo}
 							</h1>
 							<Ornamento className="my-7 justify-start" />
@@ -116,7 +116,7 @@ export default async function ProdutoPage({ params }: Props) {
 									`Olá, Bruxo Lira. Tenho interesse em: ${produto.titulo} (${produto.valor}).`,
 								)}
 								externo
-								className="mt-8 w-full sm:w-auto"
+								className="mt-8 w-full max-[359px]:px-5 sm:w-auto"
 							>
 								<FaWhatsapp size={18} />
 								Iniciar atendimento
