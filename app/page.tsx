@@ -18,7 +18,7 @@ export default function Home() {
 			<QuemConduz />
 			<ComoFunciona />
 			<Destaques />
-			<section className="brilho-vela border-t border-linha px-5 py-24 sm:py-32">
+			<section className="brilho-vela overflow-x-clip border-t border-linha px-5 py-24 sm:py-32">
 				<Apostila verMais />
 			</section>
 			<Relatos />
